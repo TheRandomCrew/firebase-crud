@@ -6,7 +6,7 @@
     "author": "Israel Laguan",
     "license": "MIT",
     "dependencies": {
-        "firebase": "^11.7.3"
+        "firebase": "^13.5.1"
     },
     "repository": "git@github.com:Israel-Laguan/firebase-crud.git",
     "devDependencies": {
